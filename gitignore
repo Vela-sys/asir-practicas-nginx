@@ -1,0 +1,7 @@
+# Ignorar certificados y claves privadas
+*.key
+*.crt
+*.pem
+
+# Ignorar archivos ocultos del sistema
+.DS_Store
